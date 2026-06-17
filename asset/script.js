@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
 		.then(data => {
 			// ÉTAT ACTUEL
 			// Pour l'instant en dur, mais plus tard automatique
-			const currentState = "mid";
+			const currentState = "late";
 
 			// Récupération du tableau de phrases correspondant à l’état
 			const phrases = data.bloc[currentState];
