@@ -6,14 +6,14 @@
 			"Tu refais entièrement ta garde-robe pour démarrer maintenant&#8239;?"
 		],
 		"early": [
-			"Le plus tôt est le mieux.",
-			"Prototype, entoilages, et expérimentations.",
+			"J&rsquo;aimerais avoir ton organisation.",
 			"Bravo, tu t&rsquo;y prends tôt."
 		],
 		"mid": [
 			"Tu as pensé à commander tous tes matériaux&#8239;?",
 			"Tu es large pour faire les choses correctement.",
-			"Parfaitement dans les temps."
+			"Parfaitement dans les temps.",
+			"Pense à la pimpance."
 		],
 		"late": [
 			"J&rsquo;espère que tes prochains week-end sont libres.",
@@ -29,7 +29,8 @@
 		"now": [
 			"J&rsquo;espère que tu trouveras ce qu&rsquo;il te faut au Tross.",
 			"Maintenant&#8239;? Mais tu es zinzin&#8239;?",
-			"Tu connais la différence entre l&rsquo;espoir et le dénie&#8239;?"
+			"Tu connais la différence entre l&rsquo;espoir et le dénie&#8239;?",
+			"Tu devrais pas être sur la route&#8239;?"
 		]
 	}
 }
