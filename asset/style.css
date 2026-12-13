@@ -58,16 +58,22 @@ body{
 	animation: slidein 260ms ease-in-out 250ms 1 forwards;
 }
 
-/* Gestion des éléments visibles */
-.car.too-early .minutes, .car.early .minutes, .car.mid .minutes {
-	display: none;
-}
+/* ===== Gestion des éléments visibles ====== */
+/* C'est là que j'ai regreté de ne pas avoir fait de SCSS */
 
-.car.too-early .secondes, .car.early .secondes, .car.mid .secondes, .car.late .secondes, .car.too-late .secondes{
-	display: none;
-}
-
-.car.now .jours{
+/* Too-early */
+.car.too-early .heures, .car.too-early .minutes, .car.too-early .secondes, .car.too-early .virgule,
+/* Early */
+.car.early .heures, .car.early .minutes, .car.early .secondes, .car.early .virgule,
+/* Mid */
+.car.mid .minutes, .car.mid .secondes, .car.mid .virgule,
+/* Late */
+.car.late .minutes, .car.late .secondes, .car.late .virgule,
+/* Too-late */
+.car.too-late .secondes, .car.too-late .heures .virgule,  .car.too-late .heures .et,
+/* Now */
+.car.now .jours, .car.now .et
+{
 	display: none;
 }
 
