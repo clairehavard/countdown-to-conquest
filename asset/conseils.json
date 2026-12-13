@@ -7,24 +7,29 @@
 		],
 		"early": [
 			"J&rsquo;aimerais avoir ton organisation.",
-			"Bravo, tu t&rsquo;y prends tôt."
+			"Bravo, tu t&rsquo;y prends tôt.",
+			"C&rsquo;est pas une raison pour procastiner."
 		],
 		"mid": [
 			"Tu as pensé à commander tous tes matériaux&#8239;?",
 			"Tu es large pour faire les choses correctement.",
 			"Parfaitement dans les temps.",
-			"Pense à la pimpance."
+			"Pense à la pimpance.",
+			"C&rsquo;est pas une raison pour procastiner."
 		],
 		"late": [
 			"J&rsquo;espère que tes prochains week-end sont libres.",
 			"Ça va, t&rsquo;as encore un peu de temps.",
-			"C&rsquo;est pas encore la hess, mais arrête de procrastiner."
+			"C&rsquo;est pas encore la hess, mais arrête de procrastiner.",
+			"Aller zou&#8239;! Au travail&#8239;!",
+			"Je sers le GN et c'est ma joie."
 		],
 		"too-late": [
 			"Je vais pas te mentir, c&rsquo;est chaud.",
 			"Reste focus, tu peux encore y arriver.",
 			"Avec de la chance et l&rsquo;adrénaline, tu peux y arriver",
-			"Rassures-moi, tu sais ce que tu fais&#8239;?"
+			"Rassures-moi, tu sais ce que tu fais&#8239;?",
+			"Même Ripper est en avance sur toi."
 		],
 		"now": [
 			"J&rsquo;espère que tu trouveras ce qu&rsquo;il te faut au Tross.",
